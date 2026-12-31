@@ -1,8 +1,100 @@
 {
   "schema_version": "1.0.0",
   "repository": "rahulbtc/Stonk_Public_Downloads",
-  "updated_at": "2026-12-31T00:00:00Z",
+  "updated_at": "2026-12-31T06:05:00Z",
   "publication_policy": "explicit-clearance-required",
-  "published_count": 0,
-  "documents": []
+  "published_count": 7,
+  "documents": [
+    {
+      "id": "company-overview",
+      "title": "Company Overview",
+      "description": "Company vision, operating principles, governance posture, and current validation status.",
+      "category": "company",
+      "filename": "stonk_company_overview.pdf",
+      "repo_path": "documents/company/stonk_company_overview.pdf",
+      "version": "1.0.0",
+      "publication_status": "published",
+      "sha256": "fcbdfb801791998564501db4f61cb2ca3075d25f899be45a7d773d225fe86142",
+      "size_bytes": 602715,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-overview",
+      "title": "Product Overview",
+      "description": "End-to-end research workflow, product capabilities, and evidence lineage summary.",
+      "category": "product",
+      "filename": "stonk_product_overview.pdf",
+      "repo_path": "documents/product/stonk_product_overview.pdf",
+      "version": "1.0.0",
+      "publication_status": "published",
+      "sha256": "efc70472b85e8632dbc96982c906fd560e49648e3574a67dc1bc84e460d84a9c",
+      "size_bytes": 486430,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-architecture",
+      "title": "Product & Technology Architecture",
+      "description": "System architecture, isolation boundaries, redaction controls, and engineering trade-offs.",
+      "category": "technical",
+      "filename": "stonk_product_architecture.pdf",
+      "repo_path": "documents/technical/stonk_product_architecture.pdf",
+      "version": "1.0.0",
+      "publication_status": "published",
+      "sha256": "af16a0f79a8a962fc0a4761cc6bf1b1ff9bb2cd56e48d1509cdd79755b4d43ae",
+      "size_bytes": 485902,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-documentation-pdf",
+      "title": "Product Requirements (PRD)",
+      "description": "Canonical 17-section product requirements specification with version and change history (public edition).",
+      "category": "product",
+      "filename": "Stonk_PRD.pdf",
+      "repo_path": "documents/product/Stonk_PRD.pdf",
+      "version": "1.1.0",
+      "publication_status": "published",
+      "sha256": "7088985de6c4b4cf65f6dafe3eaf6fb7605c36cf8e555c357d819b88f2e05710",
+      "size_bytes": 127329,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-documentation",
+      "title": "Product Requirements (Source)",
+      "description": "Editable Markdown source for the 17-section Product Requirements Document (public edition).",
+      "category": "product",
+      "filename": "Stonk_PRD.md",
+      "repo_path": "documents/product/Stonk_PRD.md",
+      "version": "1.1.0",
+      "publication_status": "published",
+      "sha256": "efc127ef54d993c941dae871d9ec3df0b25791cb92b4fe13a556252f41af8732",
+      "size_bytes": 23863,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-walkthrough-pdf",
+      "title": "Product Walkthrough Guide",
+      "description": "Four-minute guided tour covering the research workflow, evidence trail, and governance gates (public edition).",
+      "category": "walkthrough",
+      "filename": "Stonk_Product_Walkthrough.pdf",
+      "repo_path": "documents/walkthrough/Stonk_Product_Walkthrough.pdf",
+      "version": "1.1.0",
+      "publication_status": "published",
+      "sha256": "617274e13a9714c6070d3158f12ba4df2c5fc2d3c26b02a8422e8258a5d11bac",
+      "size_bytes": 100651,
+      "last_updated": "2026-12-31"
+    },
+    {
+      "id": "product-walkthrough",
+      "title": "Product Walkthrough (Source)",
+      "description": "Markdown source for the guided four-minute product walkthrough (public edition).",
+      "category": "walkthrough",
+      "filename": "Stonk_Product_Walkthrough.md",
+      "repo_path": "documents/walkthrough/Stonk_Product_Walkthrough.md",
+      "version": "1.1.0",
+      "publication_status": "published",
+      "sha256": "92847cab6a13ca10e439d98402b512dfb4e868eb20a9ab6edc6eb45cda9856ff",
+      "size_bytes": 7648,
+      "last_updated": "2026-12-31"
+    }
+  ]
 }
